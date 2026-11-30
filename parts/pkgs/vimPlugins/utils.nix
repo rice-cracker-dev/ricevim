@@ -1,12 +1,10 @@
-{
-  lib,
-  pkgs,
-  inputs,
-}: let
+{lib}: let
   inherit (lib) pipe filterAttrs mapAttrs;
-  inherit (pkgs.vimUtils) buildVimPlugin;
 in {
-  buildPlugins = sources: attrs:
+  buildPlugins = {
+    sources,
+    buildVimPlugin,
+  }: attrs:
     mapAttrs (name: src:
       buildVimPlugin ({
           inherit name src;
@@ -14,9 +12,9 @@ in {
         // (attrs.${name} or {})))
     sources;
 
-  getPluginSourcesFromPins = pins:
-    pipe pins [
+  getPluginSourcesFromInputs = pins:
+    pipe pins._meta [
       (filterAttrs (_: pin: (pin ? group) && pin.group == "plugin"))
-      (mapAttrs (name: _: inputs.${name}))
+      (mapAttrs (name: _: pins.${name}))
     ];
 }

@@ -5,10 +5,11 @@
   vimPlugins,
 }: let
   inherit (vimPlugins) plenary-nvim;
-  inherit (import ./utils.nix {inherit lib inputs pkgs;}) buildPlugins getPluginSourcesFromPins;
+  inherit (import ./utils.nix {inherit lib;}) buildPlugins getPluginSourcesFromInputs;
 in
-  buildPlugins (
-    getPluginSourcesFromPins (fromTOML (builtins.readFile ../../../.tack/pins.toml)).inputs
-  ) {
+  buildPlugins {
+    inherit (pkgs.vimUtils) buildVimPlugin;
+    sources = getPluginSourcesFromInputs inputs;
+  } {
     neonuget.dependencies = [plenary-nvim];
   }
