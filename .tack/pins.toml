@@ -26,3 +26,8 @@ group = "plugin"
 url = "github:pugarte7/clip-paste.nvim"
 type = "fetch"
 group = "plugin"
+
+[inputs.agentic-nvim]
+url = "github:carlos-algms/agentic.nvim"
+type = "fetch"
+group = "plugin"

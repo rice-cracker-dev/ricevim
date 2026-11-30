@@ -1,4 +1,20 @@
 {
+  "$declared": {
+    "agentic-nvim": "github:carlos-algms/agentic.nvim"
+  },
+  "agentic-nvim": {
+    "type": "github",
+    "owner": "carlos-algms",
+    "repo": "agentic.nvim",
+    "rev": "4750d6ce4298b3018dd67f975a1457afbeeaa09f",
+    "narHash": "sha256-LfjVF0Elq0VQLxO3LQZKjt6IdsK2JvUlW8mw1EeA+Hk=",
+    "lastModified": 1794163466,
+    "archive": {
+      "hash": "sha256-u5TxaiOcBz2tv4hpnpoVbx6A34hDykNhl1vEh2XyMIY=",
+      "outHash": "sha256-RXYM5WRPzBtZvHQuWU/VuI02sIRjYNqe2v72EYLbgUg="
+    },
+    "public": true
+  },
   "clip-paste-nvim": {
     "type": "github",
     "owner": "pugarte7",

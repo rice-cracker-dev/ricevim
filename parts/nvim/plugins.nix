@@ -48,6 +48,7 @@
       ++ (with self'.legacyPackages.vimPlugins; [
         neonuget
         clip-paste-nvim
+        agentic-nvim
       ]);
   };
 }
