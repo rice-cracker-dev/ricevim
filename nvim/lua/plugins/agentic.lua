@@ -70,7 +70,7 @@ return {
         mode = { 'n', 'v' },
       },
       {
-        '<leader>ad',
+        '<leader>od',
         function()
           require('agentic').add_current_line_diagnostics()
         end,
@@ -78,7 +78,7 @@ return {
         mode = { 'n' },
       },
       {
-        '<leader>aD',
+        '<leader>oD',
         function()
           require('agentic').add_buffer_diagnostics()
         end,
