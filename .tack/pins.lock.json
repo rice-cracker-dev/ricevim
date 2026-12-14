@@ -5,6 +5,7 @@
     "flake-parts": "github:hercules-ci/flake-parts",
     "mnw": "github:Gerg-L/mnw",
     "neonuget": "github:MonsieurTib/neonuget",
+    "nib": "github:manic-systems/nib",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable"
   },
   "agentic-nvim": {
@@ -52,6 +53,15 @@
     "rev": "bc174044b009a19a6fa39fbcb5b90ddf1f874267",
     "narHash": "sha256-9e2AGHBQn8VWfRX4BpnqvGwhw/faLYbAhzdzUbdQYwU=",
     "lastModified": 1769591826
+  },
+  "nib": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "nib",
+    "rev": "4253875aba6cc162591b6f894ef32d7ddcff95cb",
+    "narHash": "sha256-b10u3FNT+rNQSt35cJGTMqf2yaAiOelxrqcbSJlhG5c=",
+    "lastModified": 1797205599,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",

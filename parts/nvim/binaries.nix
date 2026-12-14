@@ -1,6 +1,7 @@
 {
   pkgs,
   lib,
+  inputs',
   ...
 }: let
   inherit (lib) mkOption;
@@ -11,7 +12,6 @@ in {
     default = with pkgs; [
       # lsps
       lua-language-server
-      nixd
       astro-language-server
       vscode-langservers-extracted
       svelte-language-server
@@ -29,6 +29,7 @@ in {
       typescript-language-server
       tombi # lsp, formatter, linter
       roslyn-ls
+      inputs'.nib.packages.default
 
       # formatters
       stylua

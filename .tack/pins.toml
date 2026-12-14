@@ -31,3 +31,6 @@ group = "plugin"
 url = "github:carlos-algms/agentic.nvim"
 type = "fetch"
 group = "plugin"
+
+[inputs.nib]
+url = "github:manic-systems/nib"
