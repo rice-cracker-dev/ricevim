@@ -39,7 +39,6 @@ in {
       nufmt
       zig # zig fmt
       csharpier
-      oxfmt
 
       # linters
       selene
